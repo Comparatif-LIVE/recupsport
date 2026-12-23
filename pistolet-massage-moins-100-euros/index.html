@@ -6,170 +6,214 @@
 <title>Pistolet de massage à moins de 100 € : le comparatif 2026</title>
 <meta name="description" content="Pas besoin d'un Theragun à 400 € : les pistolets de massage sérieux à moins de 100 €, les specs qui comptent vraiment (amplitude, blocage, bruit) et les pièges.">
 <link rel="canonical" href="https://recupsport.fr/pistolet-massage-moins-100-euros/">
+<link rel="preload" href="/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{
-  --fond:#fcfdfd;        /* blanc froid */
-  --encre:#16303d;       /* bleu glacier profond */
-  --cyan:#147b96;        /* accent mesure */
-  --givre:#e7f0f2;       /* fond froid léger */
-  --filet:#c9d6da;       /* filets */
-  --rouge:#bc3f33;       /* contre-indications uniquement */
-}
-@font-face{font-family:'Archivo';src:url('/fonts/archivo.woff2') format('woff2-variations');
-  font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-@font-face{font-family:'SourceSerif';src:url('/fonts/sourceserif.woff2') format('woff2-variations');
-  font-weight:200 900;font-display:swap}
+:root{--navy:#0f2a43;--bleu:#1576d1;--bleu-clair:#e8f2fc;--orange:#f2681f;--orange-f:#d6560d;
+--texte:#243240;--gris:#5b6b7a;--fond:#f4f6f9;--bord:#e1e6ec;--rouge:#d64545;--vert:#178a5c}
+@font-face{font-family:'Figtree';src:url('/fonts/figtree.woff2') format('woff2-variations');font-weight:300 900;font-display:swap}
 *{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{font-family:'SourceSerif',Georgia,serif;font-size:18px;line-height:1.62;
-  color:var(--encre);background:var(--fond)}
-h1,h2,h3,.arch{font-family:'Archivo',Arial,sans-serif}
-a{color:var(--cyan)}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
-.wrap{max-width:780px;margin:0 auto;padding:0 22px}
+body{font-family:'Figtree',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:17px;line-height:1.65;color:var(--texte);background:#fff}
+img{max-width:100%;display:block}
+a{color:var(--bleu)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--bleu);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
 
-/* ---- masthead ---- */
-.masthead{border-bottom:3px solid var(--encre)}
-.masthead .wrap{display:flex;justify-content:space-between;align-items:baseline;
-  flex-wrap:wrap;gap:8px 18px;padding-top:20px;padding-bottom:14px}
-.logo{font-family:'Archivo';font-stretch:72%;font-weight:800;font-size:1.5rem;
-  letter-spacing:.01em;color:var(--encre);text-decoration:none}
-.logo span{color:var(--cyan)}
-nav{display:flex;gap:16px;flex-wrap:wrap}
-nav a{font-family:'Archivo';font-stretch:85%;font-weight:560;font-size:.95rem;
-  color:var(--encre);text-decoration:none;border-bottom:2px solid transparent;padding-bottom:1px}
-nav a:hover{border-color:var(--cyan)}
+/* en-tête */
+.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--bord)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.25rem;color:var(--navy);text-decoration:none;letter-spacing:-.01em}
+.top nav{display:flex;gap:4px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.top nav::-webkit-scrollbar{display:none}
+.top nav a{color:var(--texte);text-decoration:none;font-weight:600;font-size:.95rem;padding:8px 12px;border-radius:8px}
+.top nav a:hover{background:var(--fond);color:var(--bleu)}
 
-/* ---- tête de page ---- */
-.entete{padding:46px 0 0}
-.entete h1{font-stretch:70%;font-weight:740;font-size:clamp(2rem,5.2vw,3.1rem);
-  line-height:1.04;letter-spacing:-.005em;max-width:24ch;text-wrap:balance}
-.entete .chapeau{margin-top:18px;max-width:62ch;font-size:1.06rem}
-.entete .signature{margin-top:14px;font-size:.92rem;font-style:italic;color:#4e6570}
-.entete .signature b{font-style:normal;font-weight:620}
+/* tête d'article */
+.art-head{background:var(--fond);padding:30px 0 0}
+.fil{font-size:.86rem;color:var(--gris);margin-bottom:14px}
+.fil a{color:var(--gris);text-decoration:none}
+.fil a:hover{color:var(--bleu)}
+.cat{display:inline-block;background:var(--bleu);color:#fff;font-weight:700;font-size:.8rem;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.art-head h1{font-size:clamp(1.9rem,4.2vw,2.9rem);line-height:1.12;font-weight:800;color:var(--navy);letter-spacing:-.02em;max-width:22ch}
+.lead{font-size:1.14rem;color:#3a4a5a;max-width:66ch;margin-top:16px}
+.auteur{display:flex;align-items:center;gap:12px;margin-top:22px;font-size:.92rem;color:var(--gris);line-height:1.35}
+.avatar{width:42px;height:42px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;flex:none}
+.auteur b{color:var(--navy);font-size:1rem}
+.hero{margin:28px 0 0;position:relative;top:34px}
+.hero img{width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;border-radius:18px;box-shadow:0 14px 34px rgba(15,42,67,.18)}
+.nohero{height:30px}
+.apres-hero{height:34px}
 
-/* ---- la règle graduée (signature du site) ---- */
-.releve{margin:30px 0 0;border-bottom:2px solid var(--encre);
-  display:flex;flex-wrap:wrap;gap:14px 26px;padding-bottom:16px}
-.releve .pt{border-left:2px solid var(--encre);padding-left:10px;flex:1 1 0;min-width:150px}
-.releve .pt b{display:block;font-family:'Archivo';font-stretch:75%;font-weight:680;
-  font-size:1.4rem;font-variant-numeric:tabular-nums;line-height:1.1;white-space:nowrap}
-.releve .pt span{font-size:.8rem;font-style:italic;color:#4e6570;display:block;max-width:20ch}
+/* chiffres clés */
+.chiffres{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:38px 0 6px}
+.chiffres div{background:#fff;border:1px solid var(--bord);border-radius:14px;padding:16px 18px}
+.chiffres b{display:block;font-size:1.5rem;font-weight:800;color:var(--bleu);line-height:1.15}
+.chiffres span{font-size:.88rem;color:var(--gris);line-height:1.35;display:block;margin-top:4px}
 
-/* ---- corps ---- */
-main{padding:14px 0 30px}
-main h2{font-stretch:78%;font-weight:700;font-size:1.45rem;line-height:1.15;
-  margin:52px 0 14px;padding-top:14px;border-top:1px solid var(--encre)}
-main .wrap>h2:first-child{border-top:none;margin-top:26px;padding-top:0}
-main h3{font-stretch:82%;font-weight:650;font-size:1.08rem;margin:26px 0 8px}
-main p{margin:12px 0;max-width:68ch}
-main ul,main ol{margin:12px 0 12px 22px;max-width:66ch}
-main li{margin:7px 0}
-main li::marker{color:var(--cyan)}
+/* colonnes */
+.cols{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:54px;align-items:start;padding:20px 0 60px}
+.contenu{min-width:0;max-width:740px}
+.contenu h2{font-size:1.6rem;line-height:1.2;font-weight:800;color:var(--navy);letter-spacing:-.01em;margin:46px 0 14px}
+.contenu h3{font-size:1.15rem;font-weight:700;color:var(--navy);margin:28px 0 8px}
+.contenu p{margin:13px 0}
+.contenu ul,.contenu ol{margin:13px 0 13px 22px}
+.contenu li{margin:7px 0}
+.contenu li::marker{color:var(--bleu)}
+aside{position:sticky;top:90px;display:grid;gap:18px}
+.bloc{background:var(--fond);border-radius:16px;padding:20px 22px}
+.bloc h4{font-size:.98rem;font-weight:800;color:var(--navy);margin-bottom:10px}
+.bloc ol{margin-left:18px;font-size:.93rem}
+.bloc li{margin:7px 0}
+.bloc a{color:var(--texte);text-decoration:none}
+.bloc a:hover{color:var(--bleu);text-decoration:underline}
+.bloc .ok{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;margin:10px 0;line-height:1.4}
+.bloc .ok svg{flex:none;margin-top:1px}
 
-/* ---- fiche produit : entrée de relevé, pas carte ---- */
-.carte{border-top:1px solid var(--filet);margin:30px 0 0;padding:18px 0 22px;background:none}
-.carte .pour{font-family:'Archivo';font-stretch:85%;font-weight:600;font-size:.88rem;
-  color:var(--cyan);margin:0 0 4px}
-.carte h3{display:flex;justify-content:space-between;align-items:baseline;gap:14px;
-  flex-wrap:wrap;margin:0 0 8px;font-size:1.3rem;font-stretch:76%;font-weight:700}
-.carte .prix{font-variant-numeric:tabular-nums;font-stretch:72%;font-weight:740;
-  font-size:1.3rem;color:var(--encre);white-space:nowrap}
-.btn-amz{display:inline-block;margin-top:10px;background:var(--encre);color:#fff;
-  text-decoration:none;font-family:'Archivo';font-stretch:82%;font-weight:620;
-  font-size:.98rem;padding:11px 20px}
-.btn-amz:hover{background:var(--cyan)}
+/* fiches produit */
+.carte{background:#fff;border:1px solid var(--bord);border-radius:16px;padding:22px 24px;margin:22px 0;box-shadow:0 3px 14px rgba(15,42,67,.06)}
+.carte .pour{display:inline-block;background:var(--bleu-clair);color:var(--bleu);font-weight:700;font-size:.8rem;padding:4px 12px;border-radius:999px;margin:0 0 10px}
+.carte h3{display:flex;justify-content:space-between;align-items:baseline;gap:14px;flex-wrap:wrap;margin:0 0 6px;font-size:1.3rem;font-weight:800}
+.carte .prix{font-weight:800;color:var(--orange-f);white-space:nowrap}
+.btn-amz{display:inline-block;margin-top:8px;background:var(--orange);color:#fff;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:10px}
+.btn-amz:hover{background:var(--orange-f)}
 
-/* ---- blocs annotés ---- */
-.calcul{margin:28px 0;padding:4px 0 4px 20px;border-left:3px double var(--cyan);max-width:66ch}
-.calcul b:first-child{display:block;font-family:'Archivo';font-stretch:78%;font-weight:700;
-  color:var(--cyan);margin-bottom:4px}
-.terrain{margin:28px 0;padding:4px 0 4px 20px;border-left:3px solid var(--cyan);
-  font-style:italic;max-width:64ch}
-.terrain b:first-child{display:block;font-style:normal;font-family:'Archivo';
-  font-stretch:78%;font-weight:700;color:var(--cyan);margin-bottom:4px}
-.alerte{margin:28px 0;padding:14px 18px;background:#faf1ef;border-left:3px solid var(--rouge);max-width:68ch}
-.alerte b:first-child{display:block;font-family:'Archivo';font-stretch:78%;font-weight:700;
-  color:var(--rouge);margin-bottom:4px}
+/* encadrés */
+.calcul,.terrain,.alerte{border-radius:14px;padding:18px 22px;margin:24px 0}
+.calcul{background:#eef8f3;border:1px solid #cfe9dc}
+.calcul b:first-child{display:block;color:var(--vert);font-weight:800;margin-bottom:4px}
+.terrain{background:var(--bleu-clair);border:1px solid #cfe2f6}
+.terrain b:first-child{display:block;color:var(--bleu);font-weight:800;margin-bottom:4px}
+.alerte{background:#fdf1ef;border:1px solid #f3d2cc}
+.alerte b:first-child{display:block;color:var(--rouge);font-weight:800;margin-bottom:4px}
 .alerte ul{margin-left:20px}
 
-/* ---- tableaux ---- */
-table{border-collapse:collapse;width:100%;margin:22px 0;font-size:.95rem;
-  font-variant-numeric:tabular-nums}
-th{font-family:'Archivo';font-stretch:82%;font-weight:650;text-align:left;
-  padding:8px 12px 8px 0;border-bottom:2px solid var(--encre)}
-td{padding:9px 12px 9px 0;border-bottom:1px solid var(--filet);vertical-align:top}
+/* tableaux */
+table{width:100%;border-collapse:separate;border-spacing:0;margin:22px 0;font-size:.94rem;border:1px solid var(--bord);border-radius:14px;overflow:hidden}
+th{background:var(--navy);color:#fff;text-align:left;font-weight:700;padding:12px 14px}
+td{padding:12px 14px;border-top:1px solid var(--bord);vertical-align:top}
+tr:nth-child(odd) td{background:#fafbfc}
 
-/* ---- FAQ ---- */
-details{border-top:1px solid var(--filet)}
-details:last-of-type{border-bottom:1px solid var(--filet)}
-summary{font-family:'Archivo';font-stretch:80%;font-weight:620;font-size:1.02rem;
-  padding:14px 0;cursor:pointer;list-style-position:outside}
-summary::marker{color:var(--cyan)}
-details div{padding:0 0 16px}
+/* FAQ */
+details{border:1px solid var(--bord);border-radius:12px;margin:10px 0;padding:0 18px;background:#fff}
+summary{font-weight:700;color:var(--navy);padding:15px 28px 15px 0;cursor:pointer;list-style:none;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:0;top:9px;font-size:1.5rem;font-weight:400;color:var(--bleu)}
+details[open] summary::after{content:"\2013"}
+details div{padding:0 0 14px}
 
-/* ---- continuer + footer ---- */
-.continuer{margin-top:56px;border-top:3px solid var(--encre);padding:22px 0 34px}
-.continuer h2{border:none;margin:0 0 10px;padding:0;font-size:1.15rem}
-.continuer a{display:block;margin:7px 0;font-weight:560;font-family:'Archivo';font-stretch:84%;
-  color:var(--encre);text-decoration-color:var(--cyan)}
-footer{background:var(--encre);color:#b9c9d1;padding:34px 0;font-size:.88rem}
-footer p{margin:7px 0;max-width:75ch}
-footer b{color:#fff}
-footer a{color:#fff}
-.date-releve{font-size:.84rem;font-style:italic;color:#4e6570}
+/* cartes d'articles */
+.suite{background:var(--fond);padding:46px 0 56px}
+.suite h2,.sec h2{font-size:1.55rem;font-weight:800;color:var(--navy);letter-spacing:-.01em;margin-bottom:22px}
+.grille{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--bord);border-radius:16px;overflow:hidden;text-decoration:none;color:var(--texte);display:flex;flex-direction:column;transition:box-shadow .15s,transform .15s}
+.card:hover{box-shadow:0 10px 26px rgba(15,42,67,.13);transform:translateY(-2px)}
+.card img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.card .ph{aspect-ratio:16/10;background:linear-gradient(135deg,#0f2a43,#1576d1)}
+.card .in{padding:16px 18px 20px}
+.card small{color:var(--bleu);font-weight:700;font-size:.8rem}
+.card b{display:block;color:var(--navy);font-size:1.08rem;line-height:1.3;margin-top:4px}
+.card span{display:block;color:var(--gris);font-size:.9rem;margin-top:6px;line-height:1.45}
 
-@media(max-width:620px){
-  .entete h1{font-size:1.9rem}
-  .releve .pt{flex:1 1 40%;min-width:40%}
-  .releve .pt b{white-space:normal}
-  .carte h3{font-size:1.15rem}
+/* accueil */
+.h-hero{position:relative;background:var(--navy);background-size:cover;background-position:center;color:#fff;padding:92px 0 100px}
+.h-hero h1{font-size:clamp(2.2rem,5vw,3.3rem);line-height:1.08;font-weight:800;letter-spacing:-.02em;max-width:12ch}
+.h-hero p{font-size:1.15rem;max-width:40ch;margin-top:18px;color:#e3ebf3}
+.h-hero .wrap{position:relative}
+.h-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;font-weight:700;text-decoration:none;padding:14px 24px;border-radius:10px}
+.btn-1{background:var(--orange);color:#fff}
+.btn-1:hover{background:var(--orange-f)}
+.btn-2{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-2:hover{background:rgba(255,255,255,.24)}
+.sec{padding:56px 0}
+.sec.gris{background:var(--fond)}
+.sec .sous{color:var(--gris);margin:-12px 0 24px;max-width:60ch}
+.sports{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.sport{position:relative;border-radius:18px;overflow:hidden;min-height:260px;display:flex;align-items:flex-end;text-decoration:none;color:#fff;background:linear-gradient(135deg,#0f2a43,#1576d1);background-size:cover;background-position:center}
+.sport div{position:relative;padding:22px 24px;width:100%;background:linear-gradient(transparent,rgba(9,24,40,.88))}
+.sport b{display:block;font-size:1.45rem;font-weight:800}
+.sport span{font-size:.95rem;color:#dde7f0}
+.methode{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.methode div{display:flex;gap:14px;align-items:flex-start}
+.methode svg{flex:none;width:34px;height:34px}
+.methode b{display:block;color:var(--navy);font-size:1.05rem;margin-bottom:2px}
+.methode p{color:var(--gris);font-size:.95rem;line-height:1.5}
+
+/* pied de page */
+footer{background:var(--navy);color:#b7c6d4;padding:48px 0 30px;font-size:.92rem}
+.f-cols{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:40px}
+footer .logo{color:#fff;margin-bottom:12px}
+footer h5{color:#fff;font-size:.98rem;margin-bottom:10px}
+footer a{color:#dbe5ee;text-decoration:none;display:block;margin:6px 0}
+footer a:hover{color:#fff;text-decoration:underline}
+.f-bas{border-top:1px solid rgba(255,255,255,.14);margin-top:32px;padding-top:20px;font-size:.84rem;color:#93a6b8}
+.f-bas p{margin:6px 0;max-width:90ch}
+
+@media(max-width:960px){
+  .cols{grid-template-columns:1fr;gap:10px}
+  aside{position:static;order:-1;margin-top:10px}
+  aside .confiance{display:none}
+  .grille{grid-template-columns:1fr 1fr}
+  .chiffres{grid-template-columns:1fr 1fr}
+  .methode{grid-template-columns:1fr}
+  .f-cols{grid-template-columns:1fr 1fr}
+}
+@media(max-width:600px){
+  .top .wrap{height:auto;flex-direction:column;align-items:flex-start;gap:4px;padding-top:12px;padding-bottom:8px}
+  .top nav{width:100%;margin-left:-12px}
+  html{scroll-padding-top:110px}
+  .hero img{aspect-ratio:16/10;border-radius:14px}
+  .grille,.sports,.f-cols{grid-template-columns:1fr}
+  .carte{padding:18px}
+  table{display:block;overflow-x:auto}
+  .h-hero{padding:60px 0 66px;background-position:62% center}
+  .h-hero::before{content:"";position:absolute;inset:0;background:rgba(9,24,40,.42)}
+  .sport{min-height:200px}
 }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Pistolet de massage à moins de 100 € : le comparatif 2026", "description": "Pas besoin d'un Theragun à 400 € : les pistolets de massage sérieux à moins de 100 €, les specs qui comptent vraiment (amplitude, blocage, bruit) et les pièges.", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "fr-FR", "mainEntityOfPage": "https://recupsport.fr/pistolet-massage-moins-100-euros/", "author": {"@type": "Person", "name": "Pierre", "description": "Sportif amateur (padel, course à pied), teste et compare l'équipement de récupération à domicile"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://recupsport.fr/equipement-recuperation-sportive/"}, {"@type": "ListItem", "position": 2, "name": "Pistolets de massage", "item": "https://recupsport.fr/pistolet-massage-moins-100-euros/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Pistolet de massage à moins de 100 € : le comparatif 2026", "description": "Pas besoin d'un Theragun à 400 € : les pistolets de massage sérieux à moins de 100 €, les specs qui comptent vraiment (amplitude, blocage, bruit) et les pièges.", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "fr-FR", "mainEntityOfPage": "https://recupsport.fr/pistolet-massage-moins-100-euros/", "author": {"@type": "Person", "name": "Pierre", "description": "Sportif amateur (padel, course à pied), compare l'équipement de récupération à domicile"}, "image": "https://recupsport.fr/img/pistolet.webp"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://recupsport.fr/"}, {"@type": "ListItem", "position": 2, "name": "Pistolets de massage", "item": "https://recupsport.fr/pistolet-massage-moins-100-euros/"}]}</script>
 </head>
 <body>
-<header class="masthead"><div class="wrap"><a class="logo" href="/equipement-recuperation-sportive/">recupsport<span>&deg;</span></a><nav>
-<a href="/equipement-recuperation-sportive/">Par où commencer</a>
-<a href="/recuperation-running/">Running</a>
-<a href="/recuperation-padel/">Padel</a>
-<a href="/meilleur-bain-froid/">Bain froid</a>
-<a href="/pistolet-massage-moins-100-euros/">Pistolets</a>
-<a href="/a-propos/">À propos</a>
-</nav></div></header>
-<div class="entete"><div class="wrap">
+<header class="top"><div class="wrap"><a class="logo" href="/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1576d1"/><path d="M16 7v18M8.2 11.5l15.6 9M8.2 20.5l15.6-9" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg> Recupsport</a><nav><a href="/equipement-recuperation-sportive/">Par où commencer</a><a href="/recuperation-running/">Running</a><a href="/recuperation-padel/">Padel</a><a href="/meilleur-bain-froid/">Bain froid</a><a href="/pistolet-massage-moins-100-euros/">Pistolets de massage</a><a href="/a-propos/">À propos</a></nav></div></header>
+<div class="art-head"><div class="wrap">
+<div class="fil"><a href="/">Accueil</a> &rsaquo; Pistolets de massage</div>
+<span class="cat">Comparatif</span>
 <h1>Pistolet de massage à moins de 100 € : le comparatif</h1>
-<p class="chapeau">La bonne nouvelle du marché : à moins de 100 €, on trouve aujourd'hui des pistolets qui font 90 % du travail d'un Theragun à 400 €. La mauvaise : le segment déborde de modèles jetables à 25 €. Voici comment trier, et nos choix du moment.</p>
-<p class="signature"><b>Par Pierre</b> — relevé des prix et produits du 23 décembre 2026</p>
-<div class="releve"><div class="pt"><b>10-12 mm</b><span>l'amplitude minimum utile</span></div><div class="pt"><b><55 dB</b><span>le seuil d'un modèle discret</span></div><div class="pt"><b>2 min</b><span>par groupe musculaire, pas plus</span></div><div class="pt"><b>90 %</b><span>du travail d'un modèle premium</span></div></div>
+<p class="lead">La bonne nouvelle du marché : à moins de 100 €, on trouve aujourd'hui des pistolets qui font 90 % du travail d'un Theragun à 400 €. La mauvaise : le segment déborde de modèles jetables à 25 €. Voici comment trier, et nos choix du moment.</p>
+<div class="auteur"><span class="avatar">P</span><div><b>Pierre</b><br>Mis à jour le 23 décembre 2026, 2 min de lecture</div></div>
+<figure class="hero"><img src="/img/pistolet.webp" alt="Appareil de massage appliqué sur une épaule" width="1600" height="686" fetchpriority="high"></figure>
 </div></div>
-<main><div class="wrap">
+<div class="apres-hero"></div>
+<div class="wrap">
+<div class="chiffres"><div><b>10-12 mm</b><span>l'amplitude minimum utile</span></div><div><b><55 dB</b><span>le seuil d'un modèle discret</span></div><div><b>2 min</b><span>par groupe musculaire, pas plus</span></div><div><b>90 %</b><span>du travail d'un modèle premium</span></div></div>
+<div class="cols">
+<article class="contenu">
 
-<h2>Les 4 specs qui comptent (et celles qui ne servent à rien)</h2>
+<h2 id="les-4-specs-qui-comptent-et-celles-qui-ne-servent-a-rien">Les 4 specs qui comptent (et celles qui ne servent à rien)</h2>
 <ul>
-<li><b>L'amplitude (stroke)</b> — la distance parcourue par la tête, en mm. C'est LA spec : en dessous de 10 mm, le pistolet vibre plus qu'il ne percute. Vise 10-12 mm minimum.</li>
+<li><b>L'amplitude (stroke)</b> — la distance parcourue par la tête, en mm. C'est LA spec : en dessous de 10 mm, le pistolet vibre plus qu'il ne percute. Vise 10‑12 mm minimum.</li>
 <li><b>La force avant blocage (stall force)</b> — un moteur qui cale dès que tu appuies est inutilisable sur les quadriceps. Rarement affichée sur l'entrée de gamme : les avis clients la révèlent (« se bloque quand on appuie »).</li>
 <li><b>Le bruit</b> — au-delà de 60 dB, tu ne l'utiliseras pas devant la télé, donc tu ne l'utiliseras pas.</li>
 <li><b>L'ergonomie et le poids</b> — plus d'un kilo = fatigant sur soi-même, surtout pour masser son propre dos ou avant-bras.</li>
 </ul>
 <p><b>Ce qui ne compte pas :</b> le nombre de « vitesses » (3 utiles suffisent), le nombre de têtes (tu en utiliseras 2), l'écran tactile, et les percussions/minute en gros chiffres — sans amplitude derrière, c'est du marketing.</p>
 
-<h2>Nos choix à moins de 100&nbsp;€</h2>
-<div class="carte"><p class="pour">Le polyvalent</p><h3>Renpho (gamme Active / Reach) <span class="prix">40-80&nbsp;€</span></h3>
+<h2 id="nos-choix-a-moins-de-100-nbsp">Nos choix à moins de 100&nbsp;€</h2>
+<div class="carte"><p class="pour">Le polyvalent</p><h3>Renpho (gamme Active / Reach) <span class="prix">40‑80&nbsp;€</span></h3>
 <p>La marque la plus solide du segment budget sur Amazon : présence massive, SAV réactif, modèles réguliers sous les 60&nbsp;€ en promo. Amplitude correcte, bruit contenu, parfait premier pistolet pour les jambes du coureur comme l'avant-bras du padeliste.</p>
-<a class="btn-amz" href="https://www.amazon.fr/s?k=Renpho+pistolet+de+massage&tag=recupsport-21" rel="sponsored nofollow noopener" target="_blank">Voir les Renpho sur Amazon</a></div>
-<div class="carte"><p class="pour">Le chouchou des comparatifs</p><h3>Bob and Brad Q2 <span class="prix">~50-70&nbsp;€</span></h3>
+<a class="btn-amz" href="https://www.amazon.fr/s?k=Renpho+pistolet+de+massage" rel="noopener" target="_blank">Voir les Renpho sur Amazon</a></div>
+<div class="carte"><p class="pour">Le chouchou des comparatifs</p><h3>Bob and Brad Q2 <span class="prix">~50‑70&nbsp;€</span></h3>
 <p>Format mini conçu par deux kinés américains, régulièrement classé en tête des comparatifs indépendants du segment. Léger, discret, idéal en sac de sport — moins adapté si tu veux de la grosse puissance sur les quadriceps.</p>
-<a class="btn-amz" href="https://www.amazon.fr/s?k=Bob+and+Brad+Q2+pistolet+massage&tag=recupsport-21" rel="sponsored nofollow noopener" target="_blank">Voir le Bob and Brad Q2 sur Amazon</a></div>
-<div class="carte"><p class="pour">Le haut du segment</p><h3>Opove M3 Pro <span class="prix">~90-100&nbsp;€</span></h3>
+<a class="btn-amz" href="https://www.amazon.fr/s?k=Bob+and+Brad+Q2+pistolet+massage" rel="noopener" target="_blank">Voir le Bob and Brad Q2 sur Amazon</a></div>
+<div class="carte"><p class="pour">Le haut du segment</p><h3>Opove M3 Pro <span class="prix">~90‑100&nbsp;€</span></h3>
 <p>Le plus proche d'un modèle premium : amplitude et force de blocage au-dessus du lot, autonomie longue. Il flirte avec la barre des 100&nbsp;€ selon les promos — à ce prix, c'est le choix de celui qui veut un seul pistolet pour des années.</p>
-<a class="btn-amz" href="https://www.amazon.fr/s?k=Opove+M3+Pro+pistolet+massage&tag=recupsport-21" rel="sponsored nofollow noopener" target="_blank">Voir l'Opove M3 Pro sur Amazon</a></div>
+<a class="btn-amz" href="https://www.amazon.fr/s?k=Opove+M3+Pro+pistolet+massage" rel="noopener" target="_blank">Voir l'Opove M3 Pro sur Amazon</a></div>
 
-<div class="alerte"><b>Les pièges du segment</b>Les modèles génériques à 25-35&nbsp;€ aux noms imprononçables : amplitude réelle de 6-8 mm, moteur qui cale, batterie qui meurt en six mois, SAV inexistant. Les notes 4,6/5 sur quelques dizaines d'avis ne prouvent rien — c'est le profil type de l'avis gonflé. Et côté santé : jamais de pistolet sur une douleur aiguë, une articulation, le cou, ou une blessure non diagnostiquée.</div>
+<div class="alerte"><b>Les pièges du segment</b>Les modèles génériques à 25‑35&nbsp;€ aux noms imprononçables : amplitude réelle de 6‑8 mm, moteur qui cale, batterie qui meurt en six mois, SAV inexistant. Les notes 4,6/5 sur quelques dizaines d'avis ne prouvent rien — c'est le profil type de l'avis gonflé. Et côté santé : jamais de pistolet sur une douleur aiguë, une articulation, le cou, ou une blessure non diagnostiquée.</div>
 
-<h2>Bien s'en servir (c'est court)</h2>
+<h2 id="bien-s-en-servir-c-est-court">Bien s'en servir (c'est court)</h2>
 <ul>
 <li>2 minutes max par groupe musculaire, en déplaçant lentement la tête</li>
 <li>Intensité moyenne : la douleur n'est pas un indicateur d'efficacité</li>
@@ -181,13 +225,22 @@ footer a{color:#fff}
 <details><summary>Un pistolet à 60&nbsp;€ vaut-il un Theragun à 400&nbsp;€ ?</summary><div><p>Pour l'usage récupération d'un sportif amateur : l'écart de résultat est minime. Le premium achète du silence, de la finition, de l'app connectée — pas un muscle mieux massé. Si le budget est là et l'usage quotidien, le premium se défend ; sinon, non.</p></div></details>
 <details><summary>Pistolet ou rouleau de massage ?</summary><div><p>Effets proches. Le rouleau à 25&nbsp;€ est imbattable en rapport qualité/prix mais demande de se mettre au sol ; le pistolet se sort en 10 secondes, donc il sert vraiment. Le meilleur outil est celui que tu utilises.</p></div></details>
 
-</div></main>
-<div class="continuer"><div class="wrap"><h2>Continuer</h2><a href="/recuperation-padel/">La récupération au padel (l'avant-bras d'abord)</a><a href="/recuperation-running/">La récupération du coureur</a><a href="/equipement-recuperation-sportive/">Par où commencer : le guide complet</a></div></div>
+</article>
+<aside><div class="bloc"><h4>Sommaire</h4><ol><li><a href="#les-4-specs-qui-comptent-et-celles-qui-ne-servent-a-rien">Les 4 specs qui comptent (et celles qui ne servent à rien)</a></li><li><a href="#nos-choix-a-moins-de-100-nbsp">Nos choix à moins de 100&nbsp;€</a></li><li><a href="#bien-s-en-servir-c-est-court">Bien s'en servir (c'est court)</a></li></ol></div><div class="bloc confiance"><h4>Comment on travaille</h4><div class="ok"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#e8f2fc"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#1576d1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Prix et disponibilité vérifiés le 23 décembre 2026</span></div><div class="ok"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#e8f2fc"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#1576d1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Aucune marque partenaire, aucun produit offert</span></div><div class="ok"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#e8f2fc"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#1576d1" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Les limites de chaque équipement sont écrites noir sur blanc</span></div></div></aside>
+</div>
+</div>
+<section class="suite"><div class="wrap"><h2>À lire ensuite</h2><div class="grille"><a class="card" href="/equipement-recuperation-sportive/"><img src="/img/equipement-800.webp" alt="" loading="lazy" width="800" height="500"><div class="in"><small>Guide</small><b>Quel équipement de récupération choisir</b><span>Les quatre familles d'équipement, pour qui, et par où commencer selon ton budget.</span></div></a><a class="card" href="/recuperation-running/"><img src="/img/running-800.webp" alt="" loading="lazy" width="800" height="500"><div class="in"><small>Par sport</small><b>La récupération du coureur</b><span>Où mettre ton argent en premier quand tu cours trois fois par semaine ou plus.</span></div></a><a class="card" href="/recuperation-padel/"><img src="/img/padel-800.webp" alt="" loading="lazy" width="800" height="500"><div class="in"><small>Par sport</small><b>La récupération au padel</b><span>Avant-bras, mollets, bas du dos : le kit du joueur et la gestion d'un jour de tournoi.</span></div></a></div></div></section>
 <footer><div class="wrap">
-<p><b>recupsport°</b> — le comparateur indépendant de la récupération sportive à domicile. Par Pierre.</p>
-<p>En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises. Les liens vers Amazon sont rémunérés ; aucune marque ne finance ni ne relit les contenus de ce site.</p>
+<div class="f-cols">
+<div><a class="logo" href="/"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1576d1"/><path d="M16 7v18M8.2 11.5l15.6 9M8.2 20.5l15.6-9" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg> Recupsport</a><p>Le guide indépendant de la récupération sportive à domicile : bain froid, pressothérapie, pistolets de massage. Par Pierre, sportif amateur.</p></div>
+<div><h5>Guides et comparatifs</h5><a href="/equipement-recuperation-sportive/">Quel équipement de récupération choisir</a><a href="/recuperation-running/">La récupération du coureur</a><a href="/recuperation-padel/">La récupération au padel</a><a href="/meilleur-bain-froid/">Meilleur bain froid : le comparatif</a><a href="/cout-bain-froid/">Combien coûte vraiment un bain froid</a><a href="/protocole-bain-froid/">Bain froid : température, durée, fréquence</a><a href="/pistolet-massage-moins-100-euros/">Pistolets de massage à moins de 100 €</a><a href="/avis-fitem/">Avis Fitem : les bottes de pressothérapie</a></div>
+<div><h5>Le site</h5><a href="/a-propos/">À propos et méthode</a><a href="/equipement-recuperation-sportive/">Par où commencer</a></div>
+</div>
+<div class="f-bas">
+<p>Aucun lien de ce site n'est rémunéré et aucune marque ne finance ni ne relit les contenus.</p>
 <p>Les informations de ce site ne remplacent pas un avis médical. En cas de pathologie, notamment cardiovasculaire, demande l'avis d'un médecin avant toute exposition au froid ou utilisation d'un appareil de récupération.</p>
-<p><a href="/a-propos/">À propos &amp; méthode</a></p>
+<p>Photos Unsplash : Sandra Seitamaa, Anastase Maragos, Sporlab, Vidar Nordli-Mathisen, Jan Antonin Kolar, Todd Quackenbush, Julius Toltesi, Michael DeMoya.</p>
+</div>
 </div></footer>
 </body>
 </html>
