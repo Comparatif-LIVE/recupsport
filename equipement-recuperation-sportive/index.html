@@ -7,69 +7,131 @@
 <meta name="description" content="Bain froid, pressothérapie, pistolet de massage, électrostimulation : le guide indépendant pour choisir ta récupération selon ton sport et ton budget.">
 <link rel="canonical" href="https://recupsport.fr/equipement-recuperation-sportive/">
 <style>
-:root{--jaune:#ffd60a;--bleu:#1a3fd6;--noir:#000;--creme:#faf7f0;--rouge:#d62828}
-@font-face{font-family:'Bricolage';src:url('/fonts/bricolage.woff2') format('woff2-variations');font-weight:200 800;font-display:swap}
-@font-face{font-family:'Instrument';src:url('/fonts/instrument.woff2') format('woff2-variations');font-weight:400 700;font-display:swap}
+:root{
+  --fond:#fcfdfd;        /* blanc froid */
+  --encre:#16303d;       /* bleu glacier profond */
+  --cyan:#147b96;        /* accent mesure */
+  --givre:#e7f0f2;       /* fond froid léger */
+  --filet:#c9d6da;       /* filets */
+  --rouge:#bc3f33;       /* contre-indications uniquement */
+}
+@font-face{font-family:'Archivo';src:url('/fonts/archivo.woff2') format('woff2-variations');
+  font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:'SourceSerif';src:url('/fonts/sourceserif.woff2') format('woff2-variations');
+  font-weight:200 900;font-display:swap}
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Instrument',system-ui,sans-serif;color:var(--noir);background:#fff;line-height:1.65;font-size:17px}
-h1,h2,h3{font-family:'Bricolage',system-ui,sans-serif;line-height:1.15}
-a{color:var(--bleu)}
-.wrap{max-width:860px;margin:0 auto;padding:0 20px}
-header{border-bottom:3px solid var(--noir)}
-.topbar{display:flex;justify-content:space-between;align-items:center;padding:14px 0;flex-wrap:wrap;gap:8px}
-.logo{font-family:'Bricolage';font-weight:800;font-size:1.3rem;text-decoration:none;color:var(--noir)}
-.logo span{background:var(--jaune);padding:0 6px}
-nav{display:flex;gap:14px;flex-wrap:wrap;font-size:.92rem}
-nav a{text-decoration:none;color:var(--noir);border-bottom:2px solid transparent}
-nav a:hover{border-color:var(--jaune)}
-.hero{background:var(--noir);color:#fff;padding:52px 0 44px}
-.hero h1{font-size:clamp(1.7rem,4.5vw,2.6rem);font-weight:800;max-width:720px}
-.hero h1 em{font-style:normal;background:var(--jaune);color:var(--noir);padding:0 8px}
-.hero p{margin-top:14px;max-width:640px;color:#ddd}
-.byline{margin-top:18px;font-size:.88rem;color:#aaa}
-.strip{background:var(--jaune);padding:16px 0}
-.strip .wrap{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}
-.strip b{display:block;font-family:'Bricolage';font-size:1.25rem}
-.strip div{font-size:.82rem;min-width:130px}
-main{padding:40px 0 10px}
-main h2{font-size:1.5rem;margin:42px 0 14px;border-left:8px solid var(--jaune);padding-left:12px}
-main h3{font-size:1.15rem;margin:26px 0 10px}
-main p{margin:12px 0}
-main ul,main ol{margin:12px 0 12px 24px}
-main li{margin:6px 0}
-.carte{border:2px solid var(--noir);background:var(--creme);box-shadow:6px 6px 0 var(--noir);padding:22px;margin:26px 0}
-.carte h3{margin-top:0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
-.carte .prix{font-family:'Bricolage';font-weight:800;background:var(--jaune);padding:0 8px;white-space:nowrap}
-.carte .pour{font-size:.88rem;text-transform:uppercase;letter-spacing:.06em;color:var(--bleu);font-weight:700;margin-bottom:8px}
-.btn-amz{display:inline-block;margin-top:12px;background:var(--noir);color:#fff;text-decoration:none;font-family:'Bricolage';font-weight:700;padding:10px 18px}
-.btn-amz:hover{background:var(--bleu)}
-.calcul{background:var(--jaune);padding:18px 20px;margin:26px 0;border:2px solid var(--noir)}
-.calcul b:first-child{font-family:'Bricolage';display:block;margin-bottom:6px}
-.terrain{background:var(--jaune);padding:18px 20px;margin:26px 0;transform:rotate(-.4deg);box-shadow:4px 4px 0 rgba(0,0,0,.15)}
-.terrain b:first-child{font-family:'Bricolage';display:block;margin-bottom:6px}
-.alerte{border:2px solid var(--rouge);background:#fff5f5;padding:18px 20px;margin:26px 0}
-.alerte b:first-child{color:var(--rouge);font-family:'Bricolage';display:block;margin-bottom:6px}
-table{border-collapse:collapse;width:100%;margin:20px 0;font-size:.92rem}
-th{background:var(--noir);color:#fff;text-align:left;padding:10px}
-td{border:1px solid #ccc;padding:9px 10px;vertical-align:top}
-tr:nth-child(even) td{background:var(--creme)}
-details{border:2px solid var(--noir);margin:10px 0;background:#fff}
-summary{font-family:'Bricolage';font-weight:700;padding:13px 16px;cursor:pointer}
-details div{padding:0 16px 14px}
-.continuer{background:var(--creme);border-top:3px solid var(--noir);margin-top:48px;padding:28px 0}
-.continuer h2{border:none;padding:0;font-size:1.2rem;margin:0 0 10px}
-.continuer a{display:block;margin:6px 0;font-weight:600}
-footer{background:var(--noir);color:#bbb;margin-top:0;padding:30px 0;font-size:.84rem}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-family:'SourceSerif',Georgia,serif;font-size:18px;line-height:1.62;
+  color:var(--encre);background:var(--fond)}
+h1,h2,h3,.arch{font-family:'Archivo',Arial,sans-serif}
+a{color:var(--cyan)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
+.wrap{max-width:780px;margin:0 auto;padding:0 22px}
+
+/* ---- masthead ---- */
+.masthead{border-bottom:3px solid var(--encre)}
+.masthead .wrap{display:flex;justify-content:space-between;align-items:baseline;
+  flex-wrap:wrap;gap:8px 18px;padding-top:20px;padding-bottom:14px}
+.logo{font-family:'Archivo';font-stretch:72%;font-weight:800;font-size:1.5rem;
+  letter-spacing:.01em;color:var(--encre);text-decoration:none}
+.logo span{color:var(--cyan)}
+nav{display:flex;gap:16px;flex-wrap:wrap}
+nav a{font-family:'Archivo';font-stretch:85%;font-weight:560;font-size:.95rem;
+  color:var(--encre);text-decoration:none;border-bottom:2px solid transparent;padding-bottom:1px}
+nav a:hover{border-color:var(--cyan)}
+
+/* ---- tête de page ---- */
+.entete{padding:46px 0 0}
+.entete h1{font-stretch:70%;font-weight:740;font-size:clamp(2rem,5.2vw,3.1rem);
+  line-height:1.04;letter-spacing:-.005em;max-width:24ch;text-wrap:balance}
+.entete .chapeau{margin-top:18px;max-width:62ch;font-size:1.06rem}
+.entete .signature{margin-top:14px;font-size:.92rem;font-style:italic;color:#4e6570}
+.entete .signature b{font-style:normal;font-weight:620}
+
+/* ---- la règle graduée (signature du site) ---- */
+.releve{margin:30px 0 0;border-bottom:2px solid var(--encre);
+  display:flex;flex-wrap:wrap;gap:14px 26px;padding-bottom:16px}
+.releve .pt{border-left:2px solid var(--encre);padding-left:10px;flex:1 1 0;min-width:150px}
+.releve .pt b{display:block;font-family:'Archivo';font-stretch:75%;font-weight:680;
+  font-size:1.4rem;font-variant-numeric:tabular-nums;line-height:1.1;white-space:nowrap}
+.releve .pt span{font-size:.8rem;font-style:italic;color:#4e6570;display:block;max-width:20ch}
+
+/* ---- corps ---- */
+main{padding:14px 0 30px}
+main h2{font-stretch:78%;font-weight:700;font-size:1.45rem;line-height:1.15;
+  margin:52px 0 14px;padding-top:14px;border-top:1px solid var(--encre)}
+main .wrap>h2:first-child{border-top:none;margin-top:26px;padding-top:0}
+main h3{font-stretch:82%;font-weight:650;font-size:1.08rem;margin:26px 0 8px}
+main p{margin:12px 0;max-width:68ch}
+main ul,main ol{margin:12px 0 12px 22px;max-width:66ch}
+main li{margin:7px 0}
+main li::marker{color:var(--cyan)}
+
+/* ---- fiche produit : entrée de relevé, pas carte ---- */
+.carte{border-top:1px solid var(--filet);margin:30px 0 0;padding:18px 0 22px;background:none}
+.carte .pour{font-family:'Archivo';font-stretch:85%;font-weight:600;font-size:.88rem;
+  color:var(--cyan);margin:0 0 4px}
+.carte h3{display:flex;justify-content:space-between;align-items:baseline;gap:14px;
+  flex-wrap:wrap;margin:0 0 8px;font-size:1.3rem;font-stretch:76%;font-weight:700}
+.carte .prix{font-variant-numeric:tabular-nums;font-stretch:72%;font-weight:740;
+  font-size:1.3rem;color:var(--encre);white-space:nowrap}
+.btn-amz{display:inline-block;margin-top:10px;background:var(--encre);color:#fff;
+  text-decoration:none;font-family:'Archivo';font-stretch:82%;font-weight:620;
+  font-size:.98rem;padding:11px 20px}
+.btn-amz:hover{background:var(--cyan)}
+
+/* ---- blocs annotés ---- */
+.calcul{margin:28px 0;padding:4px 0 4px 20px;border-left:3px double var(--cyan);max-width:66ch}
+.calcul b:first-child{display:block;font-family:'Archivo';font-stretch:78%;font-weight:700;
+  color:var(--cyan);margin-bottom:4px}
+.terrain{margin:28px 0;padding:4px 0 4px 20px;border-left:3px solid var(--cyan);
+  font-style:italic;max-width:64ch}
+.terrain b:first-child{display:block;font-style:normal;font-family:'Archivo';
+  font-stretch:78%;font-weight:700;color:var(--cyan);margin-bottom:4px}
+.alerte{margin:28px 0;padding:14px 18px;background:#faf1ef;border-left:3px solid var(--rouge);max-width:68ch}
+.alerte b:first-child{display:block;font-family:'Archivo';font-stretch:78%;font-weight:700;
+  color:var(--rouge);margin-bottom:4px}
+.alerte ul{margin-left:20px}
+
+/* ---- tableaux ---- */
+table{border-collapse:collapse;width:100%;margin:22px 0;font-size:.95rem;
+  font-variant-numeric:tabular-nums}
+th{font-family:'Archivo';font-stretch:82%;font-weight:650;text-align:left;
+  padding:8px 12px 8px 0;border-bottom:2px solid var(--encre)}
+td{padding:9px 12px 9px 0;border-bottom:1px solid var(--filet);vertical-align:top}
+
+/* ---- FAQ ---- */
+details{border-top:1px solid var(--filet)}
+details:last-of-type{border-bottom:1px solid var(--filet)}
+summary{font-family:'Archivo';font-stretch:80%;font-weight:620;font-size:1.02rem;
+  padding:14px 0;cursor:pointer;list-style-position:outside}
+summary::marker{color:var(--cyan)}
+details div{padding:0 0 16px}
+
+/* ---- continuer + footer ---- */
+.continuer{margin-top:56px;border-top:3px solid var(--encre);padding:22px 0 34px}
+.continuer h2{border:none;margin:0 0 10px;padding:0;font-size:1.15rem}
+.continuer a{display:block;margin:7px 0;font-weight:560;font-family:'Archivo';font-stretch:84%;
+  color:var(--encre);text-decoration-color:var(--cyan)}
+footer{background:var(--encre);color:#b9c9d1;padding:34px 0;font-size:.88rem}
+footer p{margin:7px 0;max-width:75ch}
+footer b{color:#fff}
 footer a{color:#fff}
-footer p{margin:6px 0}
-.date-releve{font-size:.84rem;color:#555;background:var(--creme);display:inline-block;padding:4px 10px;border:1px solid #ddd;margin-bottom:6px}
-@media(max-width:600px){.strip .wrap{gap:14px}.carte{box-shadow:4px 4px 0 var(--noir)}}
+.date-releve{font-size:.84rem;font-style:italic;color:#4e6570}
+
+@media(max-width:620px){
+  .entete h1{font-size:1.9rem}
+  .releve .pt{flex:1 1 40%;min-width:40%}
+  .releve .pt b{white-space:normal}
+  .carte h3{font-size:1.15rem}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Récupération sportive à domicile : quel équipement choisir (2026)", "description": "Bain froid, pressothérapie, pistolet de massage, électrostimulation : le guide indépendant pour choisir ta récupération selon ton sport et ton budget.", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "fr-FR", "mainEntityOfPage": "https://recupsport.fr/equipement-recuperation-sportive/", "author": {"@type": "Person", "name": "Pierre", "description": "Sportif amateur (padel, course à pied), teste et compare l'équipement de récupération à domicile"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://recupsport.fr/equipement-recuperation-sportive/"}, {"@type": "ListItem", "position": 2, "name": "Quel équipement choisir", "item": "https://recupsport.fr/equipement-recuperation-sportive/"}]}</script>
 </head>
 <body>
-<header><div class="wrap topbar"><a class="logo" href="/equipement-recuperation-sportive/">Recup<span>sport</span></a><nav>
+<header class="masthead"><div class="wrap"><a class="logo" href="/equipement-recuperation-sportive/">recupsport<span>&deg;</span></a><nav>
 <a href="/equipement-recuperation-sportive/">Par où commencer</a>
 <a href="/recuperation-running/">Running</a>
 <a href="/recuperation-padel/">Padel</a>
@@ -77,21 +139,25 @@ footer p{margin:6px 0}
 <a href="/pistolet-massage-moins-100-euros/">Pistolets</a>
 <a href="/a-propos/">À propos</a>
 </nav></div></header>
-<div class="hero"><div class="wrap"><h1>Récupération sportive à domicile : <em>quel équipement</em> choisir</h1><p>Bain froid, bottes de pressothérapie, pistolet de massage, électrostimulation… Le marché de la récup à domicile explose, et tout le monde veut te vendre sa machine. Ici, on part dans l'autre sens : de TON sport et de TON budget vers le bon équipement — et parfois, la bonne réponse est de ne rien acheter.</p><p class="byline">Par Pierre · Relevé des prix et produits : 23 décembre 2026</p></div></div>
-<div class="strip"><div class="wrap"><div><b>4 %</b>seulement des équipements vraiment utiles à tous</div><div><b>0 €</b>le levier n°1 (le sommeil) ne coûte rien</div><div><b>60-1500 €</b>la fourchette réelle du marché</div><div><b>0</b>partenariat marque sur ce site</div></div></div>
+<div class="entete"><div class="wrap">
+<h1>Récupération sportive à domicile : quel équipement choisir</h1>
+<p class="chapeau">Bain froid, bottes de pressothérapie, pistolet de massage, électrostimulation… Le marché de la récup à domicile explose, et tout le monde veut te vendre sa machine. Ici, on part dans l'autre sens : de TON sport et de TON budget vers le bon équipement — et parfois, la bonne réponse est de ne rien acheter.</p>
+<p class="signature"><b>Par Pierre</b> — relevé des prix et produits du 23 décembre 2026</p>
+<div class="releve"><div class="pt"><b>4 %</b><span>seulement des équipements vraiment utiles à tous</span></div><div class="pt"><b>0 €</b><span>le levier n°1 (le sommeil) ne coûte rien</span></div><div class="pt"><b>60-1500 €</b><span>la fourchette réelle du marché</span></div><div class="pt"><b>0</b><span>partenariat marque sur ce site</span></div></div>
+</div></div>
 <main><div class="wrap">
 
 <h2>Commence par ce qui est gratuit</h2>
 <p>Aucun appareil ne rattrapera un sommeil en vrac ou une hydratation négligée. La hiérarchie de la récupération, validée par la littérature scientifique, est brutale pour le marketing : <b>sommeil &gt; alimentation/hydratation &gt; gestion de la charge d'entraînement &gt; tout le reste</b>. Les équipements de cette page jouent dans la quatrième division — utile, mesurable, mais après les fondamentaux.</p>
-<p>Si tu dors 6 h par nuit, garde tes 300 € et achète-toi des rideaux occultants. On préfère te le dire ici plutôt qu'après ton achat.</p>
+<p>Si tu dors 6 h par nuit, garde tes 300&nbsp;€ et achète-toi des rideaux occultants. On préfère te le dire ici plutôt qu'après ton achat.</p>
 
 <h2>Les 4 familles d'équipement, et pour qui</h2>
 <table>
 <tr><th>Équipement</th><th>Budget</th><th>Le plus utile pour</th><th>Niveau de preuve</th></tr>
-<tr><td><b>Bain froid</b></td><td>60-500 € (hors chiller)</td><td>Sports d'endurance, sports à matchs rapprochés, courbatures massives</td><td>Modéré sur les courbatures, faible sur la performance — et contre-productif juste après la musculation</td></tr>
-<tr><td><b>Bottes de pressothérapie</b></td><td>100-800 €</td><td>Coureurs, cyclistes, métiers debout — sensation jambes légères</td><td>Modéré sur la perception de récupération, faible sur les marqueurs objectifs</td></tr>
-<tr><td><b>Pistolet de massage</b></td><td>40-650 €</td><td>Tout le monde — tensions localisées, échauffement ciblé</td><td>Comparable à un automassage classique, mais plus pratique donc plus utilisé</td></tr>
-<tr><td><b>Électrostimulation</b></td><td>150-900 €</td><td>Récup active sans impact, rééducation (programme kiné)</td><td>Correct en récupération basse fréquence, survendu en « renforcement sans effort »</td></tr>
+<tr><td><b>Bain froid</b></td><td>60-500&nbsp;€ (hors chiller)</td><td>Sports d'endurance, sports à matchs rapprochés, courbatures massives</td><td>Modéré sur les courbatures, faible sur la performance — et contre-productif juste après la musculation</td></tr>
+<tr><td><b>Bottes de pressothérapie</b></td><td>100-800&nbsp;€</td><td>Coureurs, cyclistes, métiers debout — sensation jambes légères</td><td>Modéré sur la perception de récupération, faible sur les marqueurs objectifs</td></tr>
+<tr><td><b>Pistolet de massage</b></td><td>40-650&nbsp;€</td><td>Tout le monde — tensions localisées, échauffement ciblé</td><td>Comparable à un automassage classique, mais plus pratique donc plus utilisé</td></tr>
+<tr><td><b>Électrostimulation</b></td><td>150-900&nbsp;€</td><td>Récup active sans impact, rééducation (programme kiné)</td><td>Correct en récupération basse fréquence, survendu en « renforcement sans effort »</td></tr>
 </table>
 
 <h2>Choisis par ton sport</h2>
@@ -102,12 +168,12 @@ footer p{margin:6px 0}
 </ul>
 
 <h2>Choisis par ton budget</h2>
-<div class="carte"><p class="pour">Moins de 100 €</p><h3>Le kit de base qui couvre 80 % des besoins</h3>
+<div class="carte"><p class="pour">Moins de 100&nbsp;€</p><h3>Le kit de base qui couvre 80 % des besoins</h3>
 <p>Un pistolet de massage sérieux d'entrée de gamme, un rouleau, une balle de massage. C'est tout, et c'est déjà beaucoup.</p>
-<p><a href="/pistolet-massage-moins-100-euros/">→ Notre comparatif des pistolets à moins de 100 €</a></p></div>
-<div class="carte"><p class="pour">100 à 300 €</p><h3>L'étage « jambes » : pressothérapie ou bain froid d'entrée</h3>
+<p><a href="/pistolet-massage-moins-100-euros/">→ Notre comparatif des pistolets à moins de 100&nbsp;€</a></p></div>
+<div class="carte"><p class="pour">100 à 300&nbsp;€</p><h3>L'étage « jambes » : pressothérapie ou bain froid d'entrée</h3>
 <p>Les bottes de pressothérapie type <a href="/avis-fitem/">Fitem</a> ou un premier bain froid portable. À choisir selon ton sport : jambes lourdes récurrentes → bottes ; courbatures globales et goût du froid → bain.</p></div>
-<div class="carte"><p class="pour">300 € et plus</p><h3>Le bain froid sérieux</h3>
+<div class="carte"><p class="pour">300&nbsp;€ et plus</p><h3>Le bain froid sérieux</h3>
 <p>Tonneau isolé de qualité, voire chiller si usage quotidien. <a href="/meilleur-bain-froid/">→ Notre comparatif des bains froids</a>, et surtout <a href="/cout-bain-froid/">le calcul du coût réel</a> avant d'acheter — c'est là que tout le monde se trompe.</p></div>
 
 <div class="alerte"><b>Avant tout achat</b>Le froid intense est contre-indiqué en cas de problème cardiovasculaire, d'hypertension non contrôlée ou de troubles circulatoires (Raynaud). La pressothérapie est contre-indiquée en cas de thrombose, phlébite ou insuffisance cardiaque. En cas de doute : médecin d'abord, achat ensuite. <a href="/protocole-bain-froid/">Les protocoles et contre-indications détaillés sont ici</a>.</div>
@@ -116,14 +182,14 @@ footer p{margin:6px 0}
 <p>Chaque produit recommandé est vérifié à la date affichée en haut de page : disponibilité réelle, note et volume d'avis, cohérence du prix. Les marques génériques aux avis gonflés sont écartées, même bien notées. Les équipements premium vendus hors Amazon sont mentionnés quand ils sont pertinents, sans lien rémunéré. Et aucune marque n'est partenaire du site — c'est notre différence avec la plupart des comparatifs du secteur.</p>
 
 <h3>FAQ</h3>
-<details><summary>Quel est le meilleur équipement de récupération pour commencer ?</summary><div><p>Pour la plupart des sportifs : un pistolet de massage à moins de 100 €. Polyvalent, utilisable tous les jours, sans installation. Le reste dépend de ton sport — voir les pages running et padel.</p></div></details>
+<details><summary>Quel est le meilleur équipement de récupération pour commencer ?</summary><div><p>Pour la plupart des sportifs : un pistolet de massage à moins de 100&nbsp;€. Polyvalent, utilisable tous les jours, sans installation. Le reste dépend de ton sport — voir les pages running et padel.</p></div></details>
 <details><summary>Les appareils de récupération remplacent-ils les étirements ou le repos ?</summary><div><p>Non. Ils complètent la récupération, ils ne remplacent ni le sommeil, ni les jours de repos, ni une charge d'entraînement bien gérée.</p></div></details>
 <details><summary>Pourquoi vos liens pointent vers Amazon ?</summary><div><p>Parce que c'est le marchand le plus simple pour comparer et retourner les produits, et parce que ce site est financé par le programme Partenaires Amazon — c'est écrit en pied de page, sans ambiguïté. Quand le meilleur produit n'est pas sur Amazon, on le dit quand même, sans lien.</p></div></details>
 
 </div></main>
 <div class="continuer"><div class="wrap"><h2>Continuer</h2><a href="/recuperation-running/">La récupération du coureur : le kit complet</a><a href="/recuperation-padel/">La récupération au padel et sports de raquette</a><a href="/meilleur-bain-froid/">Meilleur bain froid : le comparatif indépendant</a></div></div>
 <footer><div class="wrap">
-<p><b>Recupsport</b> — le comparateur indépendant de la récupération sportive à domicile. Par Pierre.</p>
+<p><b>recupsport°</b> — le comparateur indépendant de la récupération sportive à domicile. Par Pierre.</p>
 <p>En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises. Les liens vers Amazon sont rémunérés ; aucune marque ne finance ni ne relit les contenus de ce site.</p>
 <p>Les informations de ce site ne remplacent pas un avis médical. En cas de pathologie, notamment cardiovasculaire, demande l'avis d'un médecin avant toute exposition au froid ou utilisation d'un appareil de récupération.</p>
 <p><a href="/a-propos/">À propos &amp; méthode</a></p>
