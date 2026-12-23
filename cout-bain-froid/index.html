@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Combien coûte vraiment un bain froid : glace, chiller, électricité</title>
+<meta name="description" content="Le vrai prix d'un bain froid n'est pas celui du tonneau : glace l'été, chiller, électricité, eau. Le calcul complet du coût par séance, hypothèses transparentes.">
+<link rel="canonical" href="https://recupsport.fr/cout-bain-froid/">
+<style>
+:root{--jaune:#ffd60a;--bleu:#1a3fd6;--noir:#000;--creme:#faf7f0;--rouge:#d62828}
+@font-face{font-family:'Bricolage';src:url('/fonts/bricolage.woff2') format('woff2-variations');font-weight:200 800;font-display:swap}
+@font-face{font-family:'Instrument';src:url('/fonts/instrument.woff2') format('woff2-variations');font-weight:400 700;font-display:swap}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Instrument',system-ui,sans-serif;color:var(--noir);background:#fff;line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:'Bricolage',system-ui,sans-serif;line-height:1.15}
+a{color:var(--bleu)}
+.wrap{max-width:860px;margin:0 auto;padding:0 20px}
+header{border-bottom:3px solid var(--noir)}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:14px 0;flex-wrap:wrap;gap:8px}
+.logo{font-family:'Bricolage';font-weight:800;font-size:1.3rem;text-decoration:none;color:var(--noir)}
+.logo span{background:var(--jaune);padding:0 6px}
+nav{display:flex;gap:14px;flex-wrap:wrap;font-size:.92rem}
+nav a{text-decoration:none;color:var(--noir);border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--jaune)}
+.hero{background:var(--noir);color:#fff;padding:52px 0 44px}
+.hero h1{font-size:clamp(1.7rem,4.5vw,2.6rem);font-weight:800;max-width:720px}
+.hero h1 em{font-style:normal;background:var(--jaune);color:var(--noir);padding:0 8px}
+.hero p{margin-top:14px;max-width:640px;color:#ddd}
+.byline{margin-top:18px;font-size:.88rem;color:#aaa}
+.strip{background:var(--jaune);padding:16px 0}
+.strip .wrap{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap}
+.strip b{display:block;font-family:'Bricolage';font-size:1.25rem}
+.strip div{font-size:.82rem;min-width:130px}
+main{padding:40px 0 10px}
+main h2{font-size:1.5rem;margin:42px 0 14px;border-left:8px solid var(--jaune);padding-left:12px}
+main h3{font-size:1.15rem;margin:26px 0 10px}
+main p{margin:12px 0}
+main ul,main ol{margin:12px 0 12px 24px}
+main li{margin:6px 0}
+.carte{border:2px solid var(--noir);background:var(--creme);box-shadow:6px 6px 0 var(--noir);padding:22px;margin:26px 0}
+.carte h3{margin-top:0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px}
+.carte .prix{font-family:'Bricolage';font-weight:800;background:var(--jaune);padding:0 8px;white-space:nowrap}
+.carte .pour{font-size:.88rem;text-transform:uppercase;letter-spacing:.06em;color:var(--bleu);font-weight:700;margin-bottom:8px}
+.btn-amz{display:inline-block;margin-top:12px;background:var(--noir);color:#fff;text-decoration:none;font-family:'Bricolage';font-weight:700;padding:10px 18px}
+.btn-amz:hover{background:var(--bleu)}
+.calcul{background:var(--jaune);padding:18px 20px;margin:26px 0;border:2px solid var(--noir)}
+.calcul b:first-child{font-family:'Bricolage';display:block;margin-bottom:6px}
+.terrain{background:var(--jaune);padding:18px 20px;margin:26px 0;transform:rotate(-.4deg);box-shadow:4px 4px 0 rgba(0,0,0,.15)}
+.terrain b:first-child{font-family:'Bricolage';display:block;margin-bottom:6px}
+.alerte{border:2px solid var(--rouge);background:#fff5f5;padding:18px 20px;margin:26px 0}
+.alerte b:first-child{color:var(--rouge);font-family:'Bricolage';display:block;margin-bottom:6px}
+table{border-collapse:collapse;width:100%;margin:20px 0;font-size:.92rem}
+th{background:var(--noir);color:#fff;text-align:left;padding:10px}
+td{border:1px solid #ccc;padding:9px 10px;vertical-align:top}
+tr:nth-child(even) td{background:var(--creme)}
+details{border:2px solid var(--noir);margin:10px 0;background:#fff}
+summary{font-family:'Bricolage';font-weight:700;padding:13px 16px;cursor:pointer}
+details div{padding:0 16px 14px}
+.continuer{background:var(--creme);border-top:3px solid var(--noir);margin-top:48px;padding:28px 0}
+.continuer h2{border:none;padding:0;font-size:1.2rem;margin:0 0 10px}
+.continuer a{display:block;margin:6px 0;font-weight:600}
+footer{background:var(--noir);color:#bbb;margin-top:0;padding:30px 0;font-size:.84rem}
+footer a{color:#fff}
+footer p{margin:6px 0}
+.date-releve{font-size:.84rem;color:#555;background:var(--creme);display:inline-block;padding:4px 10px;border:1px solid #ddd;margin-bottom:6px}
+@media(max-width:600px){.strip .wrap{gap:14px}.carte{box-shadow:4px 4px 0 var(--noir)}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Combien coûte vraiment un bain froid : glace, chiller, électricité", "description": "Le vrai prix d'un bain froid n'est pas celui du tonneau : glace l'été, chiller, électricité, eau. Le calcul complet du coût par séance, hypothèses transparentes.", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "inLanguage": "fr-FR", "mainEntityOfPage": "https://recupsport.fr/cout-bain-froid/", "author": {"@type": "Person", "name": "Pierre", "description": "Sportif amateur (padel, course à pied), teste et compare l'équipement de récupération à domicile"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://recupsport.fr/equipement-recuperation-sportive/"}, {"@type": "ListItem", "position": 2, "name": "Coût réel du bain froid", "item": "https://recupsport.fr/cout-bain-froid/"}]}</script>
+</head>
+<body>
+<header><div class="wrap topbar"><a class="logo" href="/equipement-recuperation-sportive/">Recup<span>sport</span></a><nav>
+<a href="/equipement-recuperation-sportive/">Par où commencer</a>
+<a href="/recuperation-running/">Running</a>
+<a href="/recuperation-padel/">Padel</a>
+<a href="/meilleur-bain-froid/">Bain froid</a>
+<a href="/pistolet-massage-moins-100-euros/">Pistolets</a>
+<a href="/a-propos/">À propos</a>
+</nav></div></header>
+<div class="hero"><div class="wrap"><h1>Bain froid : <em>combien ça coûte vraiment</em> (glace, chiller, électricité)</h1><p>Le tonneau à 100 €, tout le monde sait le trouver. Ce que personne ne calcule, c'est la suite : la glace à chaque séance d'été, l'eau, et le fameux chiller « pour ne plus acheter de glace » qui coûte dix tonneaux. Voici le calcul, hypothèses sur la table.</p><p class="byline">Par Pierre · Relevé des prix et produits : 23 décembre 2026</p></div></div>
+<div class="strip"><div class="wrap"><div><b>0 €</b>la glace en hiver (robinet à 10-14 °C)</div><div><b>3-6 €</b>la séance d'été à la glace</div><div><b>~1 000 €</b>le ticket d'entrée chiller</div><div><b>2×/sem</b>le seuil où le calcul bascule</div></div></div>
+<main><div class="wrap">
+
+<h2>Les hypothèses (pour que tu puisses refaire le calcul)</h2>
+<ul>
+<li>Tonneau de 300-400 L rempli aux deux tiers, soit ~250 L d'eau</li>
+<li>Eau du robinet : ~0,004 €/L, soit ~1 € le remplissage ; on garde l'eau 1 à 2 semaines avec un couvercle</li>
+<li>Glace de supermarché : ~2-3 € le sac de 2 kg</li>
+<li>Cible récupération : 10-15 °C (pas besoin de viser 5 °C, <a href="/protocole-bain-froid/">voir le protocole</a>)</li>
+</ul>
+
+<h2>Scénario 1 — l'hiver : c'est gratuit</h2>
+<p>D'octobre à avril en France, l'eau du robinet sort entre 8 et 14 °C selon les régions. Elle est déjà à température de récupération. Le bain froid d'hiver coûte le prix de l'eau : environ 1 € le remplissage, amorti sur plusieurs séances. C'est l'argument que les vendeurs de chillers oublient de mentionner.</p>
+
+<h2>Scénario 2 — l'été à la glace</h2>
+<div class="calcul"><b>Le calcul</b>Refroidir 250 L d'eau de 22 °C à 14 °C demande dans les 2 000 kcal d'absorption, soit environ 25 kg de glace en conditions réelles (fonte, pertes). En pratique, avec un tonneau isolé et un couvercle, les pratiquants tournent à 2-3 sacs de 2 kg par séance pour maintenir la zone 12-15 °C, en ré-utilisant l'eau déjà fraîche de la veille. <b>Compte 3 à 6 € la séance d'été.</b> À 2 séances/semaine sur 4 mois d'été : <b>100 à 200 € de glace par an</b> — l'équivalent d'un deuxième tonneau.</div>
+
+<h2>Scénario 3 — le chiller</h2>
+<p>Un chiller (groupe froid) pilote la température sans glace : ~1 000-1 500 € à l'achat pour les modèles grand public vendus hors Amazon, plus l'électricité. Un chiller de 500-800 W qui maintient un bain isolé consomme grosso modo 1 à 2 kWh par jour d'usage régulier, soit 0,25-0,50 €/jour au tarif 2026. <b>Sur un an d'usage quotidien : 90 à 180 € d'électricité.</b></p>
+
+<h2>Le verdict : coût par séance sur 2 ans</h2>
+<table>
+<tr><th>Profil</th><th>Setup</th><th>Coût total 2 ans*</th><th>Coût/séance</th></tr>
+<tr><td>2 séances/sem, surtout saison froide</td><td>Tonneau 100-160 €, glace l'été</td><td>~300-500 €</td><td><b>~1,50-2,50 €</b></td></tr>
+<tr><td>3+ séances/sem toute l'année</td><td>Tonneau + glace</td><td>~500-700 €</td><td>~1,80-2,20 €</td></tr>
+<tr><td>Quotidien, température pilotée</td><td>Cuve + chiller</td><td>~1 400-2 000 €</td><td>~2-2,80 €</td></tr>
+</table>
+<p style="font-size:.85rem">*Tonneau + eau + glace ou électricité, hypothèses ci-dessus. Refais le calcul avec tes propres fréquences : c'est le nombre de séances qui écrase le coût unitaire, pas le matériel.</p>
+
+<p><b>La conclusion que le marketing ne te donnera pas :</b> en dessous de 4-5 séances par semaine à l'année, le chiller ne se justifie pas financièrement. Il s'achète pour le confort (zéro logistique) — c'est un vrai argument, mais c'est un achat de confort, pas d'économie.</p>
+
+<div class="terrain"><b>Le réflexe qui change tout</b>Couvercle systématique + bain à l'ombre : l'eau de la veille repart de 14-16 °C au lieu de 22 °C, et la facture de glace fond de moitié. C'est l'optimisation la plus rentable de toute cette page, et elle est gratuite.</div>
+
+<h3>FAQ</h3>
+<details><summary>Peut-on faire un bain froid sans rien acheter ?</summary><div><p>Oui : une douche froide de 2-3 minutes donne une partie des effets, gratuitement. Et une poubelle neuve de 100 L fait un bain d'appoint pour les jambes. Le tonneau apporte le confort et la régularité, pas la magie.</p></div></details>
+<details><summary>La glace maison au congélateur ?</summary><div><p>Un congélateur domestique produit 2-3 kg de glace par jour en bacs — insuffisant pour l'été sauf à anticiper plusieurs jours. Des bouteilles d'eau congelées réutilisables sont une alternative gratuite et propre.</p></div></details>
+
+</div></main>
+<div class="continuer"><div class="wrap"><h2>Continuer</h2><a href="/meilleur-bain-froid/">Le comparatif des bains froids</a><a href="/protocole-bain-froid/">Température, durée, fréquence : le protocole</a><a href="/equipement-recuperation-sportive/">Par où commencer : le guide complet</a></div></div>
+<footer><div class="wrap">
+<p><b>Recupsport</b> — le comparateur indépendant de la récupération sportive à domicile. Par Pierre.</p>
+<p>En tant que Partenaire Amazon, je réalise un bénéfice sur les achats remplissant les conditions requises. Les liens vers Amazon sont rémunérés ; aucune marque ne finance ni ne relit les contenus de ce site.</p>
+<p>Les informations de ce site ne remplacent pas un avis médical. En cas de pathologie, notamment cardiovasculaire, demande l'avis d'un médecin avant toute exposition au froid ou utilisation d'un appareil de récupération.</p>
+<p><a href="/a-propos/">À propos &amp; méthode</a></p>
+</div></footer>
+</body>
+</html>
